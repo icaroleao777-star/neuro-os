@@ -1,0 +1,151 @@
+body {
+
+    background: linear-gradient(to bottom, #000000, #050816);
+
+    color: cyan;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    height: 100vh;
+    margin: 0;
+
+    font-family: 'Orbitron', sans-serif;
+}
+
+h1 {
+
+    font-size: 60px;
+
+    text-shadow:
+    0 0 5px cyan,
+    0 0 10px cyan,
+    0 0 20px cyan;
+}
+
+p {
+
+    font-size: 25px;
+
+    color: white;
+
+    opacity: 0.8;
+
+    letter-spacing: 2px;
+} 
+
+.linha {
+
+    width: 300px;
+    height: 2px;
+
+    background: cyan;
+
+    margin: 20px 0;
+
+    box-shadow:
+    0 0 5px cyan,
+    0 0 10px cyan;
+}
+.painel 
+ {
+
+    border: 1px solid cyan;
+
+    padding: 50px;
+
+    border-radius: 10px;
+
+    background: rgba(0, 0, 0, 0.4);
+
+    box-shadow:
+    0 0 10px cyan,
+    0 0 30px rgba(0, 255, 255, 0.3);
+
+    animation: aparecer 2s ease;
+}
+
+button {
+
+    margin-top: 30px;
+
+    padding: 15px 40px;
+
+    background: transparent;
+
+    border: 1px solid cyan;
+
+    color: cyan;
+
+    font-family: 'Orbitron', sans-serif;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    box-shadow:
+    0 0 5px cyan;
+}
+
+button:hover {
+
+    background: cyan;
+
+    color: black;
+
+    box-shadow:
+    0 0 10px cyan,
+    0 0 30px cyan;
+}
+
+@keyframes aparecer {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(30px);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+}
+.terminal {
+
+    margin-top: 30px;
+
+    color: lime;
+
+    font-size: 14px;
+
+    opacity: 0.7;
+
+    animation: piscar 1s infinite;
+}
+
+@keyframes piscar {
+
+    0% {
+
+        opacity: 0.3;
+    }
+
+    50% {
+
+        opacity: 1;
+    }
+
+    100% {
+
+        opacity: 0.3;
+    }
+}
